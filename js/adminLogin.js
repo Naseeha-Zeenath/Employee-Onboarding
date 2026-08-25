@@ -14,8 +14,7 @@ function loginBtnOnAction() {
             icon: "success",
             draggable: true
         });
-
-        localStorage.setItem("isLoggedIn", "true")
+        window.location.href = "dashboard.html";
     } else {
 
         Swal.fire({
